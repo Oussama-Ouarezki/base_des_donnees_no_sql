@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "ens_djouadi",
+    "role": "enseignant",
+    "nom": "DJOUADI",
+    "num_enseignant": "ENS_101",
+    "login": "ydjouadi",
+    "password": "hashed_pass_01"
+  },
+  {
+    "_id": "ens_boufenar",
+    "role": "enseignant",
+    "nom": "BOUFENAR",
+    "num_enseignant": "ENS_102",
+    "login": "kboufenar",
+    "password": "hashed_pass_02"
+  },
+  {
+    "_id": "ens_guesmia",
+    "role": "enseignant",
+    "nom": "GUESMIA",
+    "num_enseignant": "ENS_103",
+    "login": "nguesmia",
+    "password": "hashed_pass_03"
+  },
+  {
+    "_id": "etu_Oussama",
+    "role": "etudiant",
+    "nom": "Ouarezki",
+    "prenom": "Oussama Abderahim",
+    "login": "ossamaabderahim",
+    "password": "etu_pass_01"
+  },
+  {
+    "_id": "etu_youcef",
+    "role": "etudiant",
+    "nom": "Mechkak",
+    "prenom": "Youcef",
+    "login": "myoucefamine",
+    "password": "etu_pass_02"
+  },
+  {
+    "_id": "etu_younes",
+    "role": "etudiant",
+    "nom": "Khemnou",
+    "prenom": "Omar",
+    "login": "younesokhemnou",
+    "password": "etu_pass_03"
+  }
+]

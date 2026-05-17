@@ -1,0 +1,85 @@
+[
+  {
+    "_id": "seance_cours_01",
+    "type": "Cours",
+    "module_id": "mod_nosql",
+    "enseignant_id": "ens_djouadi",
+    "date": "2025-11-10T10:00:00",
+    "etudiants_presents": ["etu_Oussama", "etu_youcef", "etu_younes"],
+    "activites_questions": 
+    [
+      {
+        "question_id": 1,
+        "auteur_id": "etu_Oussama",
+        "contenu": "Difference majeure entre SQL et NoSQL ?",
+        "date_post": "2025-11-10T10:15:00",
+        "commentaires": [
+          {"auteur_id": "etu_youcef", "contenu": "C'est une question de structure."},
+          {"auteur_id": "etu_younes", "contenu": "SQL utilise des tables rigides."}
+        ],
+        "reponse_enseignant": {
+          "contenu": "NoSQL gere des donnees non structurees.",
+          "auteur_id": "ens_djouadi"
+        },
+        "likes": ["etu_youcef"]
+      },
+      {
+        "question_id": 2,
+        "auteur_id": "etu_youcef",
+        "contenu": "MongoDB est-il le seul NoSQL ?",
+        "date_post": "2025-11-10T10:30:00",
+        "commentaires": [
+          {"auteur_id": "etu_Oussama", "contenu": "Non il y a aussi Cassandra."},
+          {"auteur_id": "etu_younes", "contenu": "Il existe quatre familles de NoSQL."}
+        ],
+        "reponse_enseignant": {
+          "contenu": "Non, il y a aussi les colonnes.",
+          "auteur_id": "ens_djouadi"
+        },
+        "likes": []
+      },
+      {
+        "question_id": 3,
+        "auteur_id": "etu_younes",
+        "contenu": "Date limite pour rendre le rapport ?",
+        "date_post": "2025-11-10T10:45:00",
+        "commentaires": [
+          {"auteur_id": "etu_Oussama", "contenu": "C'est indique le 18 decembre."},
+          {"auteur_id": "etu_youcef", "contenu": "Envoyer avant 20h00 par mail."}
+        ],
+        "reponse_enseignant": null,
+        "likes": ["etu_Oussama"]
+      }
+    ]
+  },
+  {
+    "_id": "seance_tp_01",
+    "type": "TP",
+    "module_id": "mod_nosql",
+    "enseignant_id": "ens_djouadi",
+    "date": "2025-11-12T14:00:00",
+    "etudiants_presents": ["etu_Oussama", "etu_younes"],
+    "activites_questions": [
+      {
+        "question_id": 1,
+        "auteur_id": "etu_Oussama",
+        "contenu": "Comment installer Docker sur mon Mac ?",
+        "date_post": "2025-11-12T14:10:00",
+        "commentaires": [
+          {"auteur_id": "etu_youcef", "contenu": "Utilise la commande docker pull."}
+        ],
+        "reponse_enseignant": null,
+        "likes": ["etu_younes"]
+      }
+    ]
+  },
+  {
+    "_id": "seance_tp_02",
+    "type": "TP",
+    "module_id": "mod_nosql",
+    "enseignant_id": "ens_djouadi",
+    "date": "2025-11-20T17:00:00",
+    "etudiants_presents": ["etu_Oussama", "etu_youcef"],
+    "activites_questions": [ ]
+  }
+]

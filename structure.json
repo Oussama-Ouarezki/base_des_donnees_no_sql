@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "spec_asd",
+    "nom_specialite": "ASD (Analyse et Science des Donnees)",
+    "responsable_id": "ens_boufenar",
+    "modules": [
+      {
+        "_id": "mod_nosql",
+        "nom_module": "BD NoSQL",
+        "resume": "Apprentissage des bases non relationnelles et Big Data",
+        "enseignants_ids": ["ens_djouadi"]
+      }
+    ]
+  }
+]
